@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Neerej S Suresan</title>
+<meta name="claude:search" content="Professional 3D portfolio of Neerej S Suresan, an identity and access management consultant. Visitors turn a photographic 3D portrait, swing an access pass that changes with each job, and watch a key set six pins in a clear padlock, one per skill group. Deep green, white and brushed gold. Also covers his company, education, certificates and contact details. A personal website, online CV or resume.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Identity and access management consultant at HCLTech, working for Allianz.">
+<style>
+@font-face{font-family:"Anek Latin";src:url(assets/anek-latin.woff2) format("woff2");font-weight:100 800;font-display:swap}
+:root{color-scheme:light dark;--paper:light-dark(#f7f8f6,#0f1c16);--ink:light-dark(#14281f,#eef1ec);--soft:light-dark(#4b5d54,#a9b8af);--line:light-dark(#d5dbd6,#2b3d34);--gold:light-dark(#8a5c10,#e3b259);--mist:light-dark(#dfe5e3,#16261e);--green:#12301f;--zari:#d9a441}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 "Anek Latin",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-weight:600;line-height:1.14;margin:0;text-wrap:balance;letter-spacing:-.012em}
+h2{font-size:clamp(32px,4.4vw,50px)}h3{font-size:clamp(23px,2.3vw,29px)}h4{font-size:19px}
+p{margin:0;max-width:62ch}ul{margin:0;padding:0;list-style:none}a{color:inherit}
+canvas{display:block;width:100%;height:100%;opacity:0;transition:opacity .7s;touch-action:pan-y;cursor:grab}canvas.on{opacity:1}canvas:active{cursor:grabbing}
+:focus-visible{outline:3px solid var(--zari);outline-offset:3px;border-radius:4px}
+.in{max-width:1240px;margin-inline:auto;padding-inline:max(20px,5vw)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:4px 22px 0;border-radius:6px;font:500 17px/1 "Anek Latin",sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer}
+.btn.main{background:var(--zari);color:#12261b}.btn.main:hover{background:#e8b658}.btn.alt{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}.btn.alt:hover{background:rgba(255,255,255,.12)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;height:100vh;height:100svh;min-height:560px;max-height:1200px;background:linear-gradient(#b9c2cf,#c9d1da 38%,#51654f 62%,var(--green) 88%);color:#fff;overflow:hidden}
+.hero>.view{position:absolute;inset:0}
+.hero .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:56%;background:linear-gradient(transparent,rgba(18,48,31,.78) 50%,var(--green) 92%);pointer-events:none}
+header{position:absolute;inset:0 0 auto;z-index:3;color:#14281f}
+header .in{min-height:60px;display:flex;align-items:center}
+header a{text-decoration:none;padding-block:12px}header a:hover{text-decoration:underline;text-underline-offset:5px}
+header nav{display:flex;flex:1;justify-content:space-between;font-weight:500}
+.hero .say{position:absolute;inset:auto 0 0;z-index:2;padding-bottom:clamp(24px,5vh,56px);pointer-events:none}
+.hero .say a{pointer-events:auto}
+.hero h1{font-size:clamp(38px,5.4vw,64px);line-height:1.02}
+.hero p{margin:10px 0 20px;font-size:clamp(17px,1.5vw,20px);max-width:44ch;color:#eef2ea}
+.hero .go{display:flex;flex-wrap:wrap;gap:12px}
+.load{position:absolute;z-index:2;left:0;right:0;top:0;height:3px}.load i{display:block;height:100%;width:0;background:var(--zari);transition:width .2s}
+@media(max-width:700px){header .x{display:none}}
+@media(min-width:900px){.hero::after{height:100%;background:linear-gradient(90deg,rgba(14,38,25,.86),rgba(14,38,25,.5) 30%,transparent 55%),linear-gradient(transparent 70%,var(--green))}.hero .say{padding-bottom:12vh}.hero .say .in>*{max-width:430px}header{color:#fff}header nav{justify-content:flex-start;gap:34px}}
+</style>
+<section class="hero" id="top">
+  <div class="view"><canvas id="portrait" role="img" aria-label="Three-dimensional portrait of Neerej S Suresan in a gold shirt, with his first name in gold letters behind him and green hills beyond"></canvas></div>
+  <div class="load" aria-hidden="true"><i id="bar"></i></div>
+  <header><div class="in"><nav aria-label="Sections"><a href="#work">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a class="x" href="#certificates">Certificates</a><a href="#contact">Contact</a></nav></div></header>
+  <div class="say"><div class="in">
+    <h1>Neerej S Suresan</h1>
+    <p>Identity and access management consultant at HCLTech, currently working for Allianz. Based in Kozhikode, Kerala.</p>
+    <div class="go"><a class="btn main" href="#contact">Get in touch</a><a class="btn alt" href="#work">View experience</a></div>
+  </div></div>
+</section>
+
+<style>
+.brief{background:var(--green);color:#f3f5f0;padding-block:clamp(36px,6vw,84px)}
+.brief .in{display:grid;gap:28px clamp(28px,6vw,96px)}
+.brief p{font-size:clamp(22px,2.4vw,31px);line-height:1.36;max-width:36ch}
+.brief dl{margin:0;display:grid;align-content:start}.brief dl div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:13px 0;border-top:1px solid rgba(255,255,255,.2)}
+.brief dt{color:#c9d5cb}.brief dd{margin:0;font-weight:500}
+@media(min-width:900px){.brief .in{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
+</style>
+<section class="brief"><div class="in">
+  <p>I work across identity governance, cybersecurity, cloud infrastructure and IT service management, and I build agentic AI and data engineering workflows.</p>
+  <dl>
+    <div><dt>Current role</dt><dd>IAM Consultant, HCLTech for Allianz</dd></div>
+    <div><dt>Founder and CEO</dt><dd><a href="#company">Njure Tech</a></dd></div>
+    <div><dt>Main platform</dt><dd>Dell One Identity Manager</dd></div>
+    <div><dt>At HCLTech</dt><dd>Since August 2022</dd></div>
+    <div><dt>Studying</dt><dd>BCA Cybersecurity, Amity University<br>B.Sc Design and Computing, BITS Pilani</dd></div>
+  </dl>
+</div></section>
+
+<style>
+.duo{position:relative}
+.duo .stage{position:sticky;top:0;height:50vh;height:50svh;z-index:1}
+@media(max-width:899px){.stage canvas{-webkit-mask-image:linear-gradient(#000 82%,transparent 96%);mask-image:linear-gradient(#000 82%,transparent 96%)}}
+.duo .col{position:relative;padding:28px max(20px,5vw) 0}
+.duo .col>h2{margin-bottom:10px}.duo .lead{color:var(--soft)}
+#work{background:var(--paper)}
+#work .stage{background:linear-gradient(var(--paper) 96%,transparent)}
+.roles article{padding:34px 0;border-top:1px solid var(--line)}.roles article:first-child{border:0}
+.when{color:var(--gold);font-weight:600}.org{font-weight:500;color:var(--soft)}
+.roles h3{margin:4px 0 4px}.roles ul{margin-top:14px;display:grid;gap:10px}.roles li{padding-left:20px;position:relative}.roles li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:2px;background:var(--zari)}
+@media(min-width:900px){
+ .duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);max-width:1400px;margin-inline:auto}
+ .duo .stage{height:100vh;height:100svh}
+ .duo .col{padding:16vh max(5vw,40px) 10vh 0}
+ .roles article{min-height:62vh;padding:6vh 0}
+ .field.flip .duo .stage{order:2}.field.flip .duo .col{padding:16vh 0 0 max(5vw,40px)}
+ #work .stage{background:none}
+}
+.early{background:var(--mist);padding-block:clamp(32px,4.5vw,60px)}
+.early h3{margin-bottom:20px}.early ul{display:grid;gap:24px 40px}.early li p:last-child{margin-top:6px}.early time,.early .d{white-space:nowrap}
+@media(min-width:900px){.early ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<div class="field" id="work"><div class="duo">
+  <div class="stage"><canvas id="pass" role="img" aria-label="A three-dimensional access pass on a white and gold lanyard. It turns over to show each role as you scroll."></canvas></div>
+  <div class="col"><h2>Experience</h2><p class="lead">Four roles at HCLTech since August 2022.</p>
+  <div class="roles">
+<article data-role="0"><p class="when">Feb 2025 to present</p><h3>Identity and Access Management Consultant</h3><p class="org">HCLTech, for Allianz</p><ul><li>Administer and optimise identity governance (IGA) processes so that access across enterprise systems stays secure and compliant.</li><li>Lead the implementation, configuration and support of Dell One Identity Manager, automating user lifecycle provisioning and role-based access control.</li><li>Manage Active Directory, Azure AD and Group Access Management, and enforce cybersecurity access controls.</li><li>Work with cross-functional teams to resolve complex identity issues.</li></ul></article>
+<article data-role="1"><p class="when">Aug 2023 to Feb 2025</p><h3>Information Systems Analyst</h3><p class="org">HCLTech, for bioMérieux</p><ul><li>Managed technical incident resolution and system stability through ServiceNow, improving SLA compliance and incident workflows.</li><li>Administered SaaS platforms, Windows client and server environments, and endpoints with SCCM and Microsoft Intune.</li><li>Led the implementation, troubleshooting and maintenance of SaaS platforms.</li></ul></article>
+<article data-role="2"><p class="when">Dec 2022 to Aug 2023</p><h3>IT Support Engineer, Intern</h3><p class="org">HCLTech, for bioMérieux</p><ul><li>Delivered technical support and resolved service requests through ServiceNow.</li><li>Wrote standard operating procedures to raise first-call resolution rates.</li></ul></article>
+<article data-role="3"><p class="when">Aug 2022 to Dec 2022</p><h3>TechBee Scholar</h3><p class="org">HCL Training and Staffing Services</p><ul><li>Trained in ITIL 4, enterprise networking fundamentals, relational databases and data centre operations.</li><li>Took leadership roles in group projects.</li></ul></article>
+  </div></div>
+</div></div>
+<section class="early"><div class="in"><h3>Earlier work</h3><ul>
+<li><h4>Business Development Executive, part-time</h4><p class="org"><span>e-Bridge Institute of Education,</span> <span class="d">Jul 2021 to Jul 2022</span></p><p>Managed client relationships in CRM tools, ran social media marketing and helped plan budgets.</p></li>
+<li><h4>Office Assistant, part-time</h4><p class="org"><span>e-Bridge Institute of Education,</span> <span class="d">Nov 2020 to Jun 2021</span></p><p>Ran daily office operations, reporting and documents in Google and Microsoft tools.</p></li>
+<li><h4>Sales Executive, part-time</h4><p class="org"><span>Holi Trip Tours and Travels,</span> <span class="d">Apr 2020 to Oct 2020</span></p><p>Managed client accounts, negotiated contracts and promoted travel services.</p></li>
+</ul></div></section>
+
+<style>
+.company{padding-block:clamp(48px,7vw,104px)}.company .lead{margin:12px 0 30px;color:var(--soft)}
+.company ul{display:grid;gap:30px clamp(28px,4vw,56px)}.company li{border-top:3px solid var(--zari);padding-top:16px}.company li p{margin-top:8px}.company li a{display:inline-block;padding:12px 0;font-weight:500;text-underline-offset:5px}
+@media(min-width:900px){.company ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="company" id="company"><div class="in">
+  <h2>Founder and CEO, Njure Tech</h2>
+  <p class="lead">Njure Tech is a remote-first operations company that plans its services around each client's budget.</p>
+  <ul>
+    <li><h3>SCRIBBLE-IT</h3><p>An open-source, self-hostable IT service management platform. It brings incidents, service requests, change approvals, assets and access management into one place, with human-supervised AI assistance.</p><a href="https://scribbleit.njuregroup.in">scribbleit.njuregroup.in</a></li>
+    <li><h3>Njure Tech</h3><p>Remote customer support, back-office, e-commerce and telecalling operations.</p><a href="https://tech.njuregroup.in">tech.njuregroup.in</a></li>
+    <li><h3>Njure Group</h3><p>The group's corporate website.</p><a href="https://njuregroup.in">njuregroup.in</a></li>
+    <li><h3>DoZo</h3><p>A platform for daily and monthly rentals and gig work in Kerala, from Njure Group.</p><a href="https://dozo.njuregroup.in">dozo.njuregroup.in</a> <span>(trial version)</span></li>
+  </ul>
+</div></section>
+
+<style>
+#skills{background:var(--green);color:#f3f5f0}
+#skills .stage{background:linear-gradient(var(--green) 96%,transparent)}
+#skills .lead{color:#c9d5cb}
+.pins article{padding:26px 0;border-top:1px solid rgba(255,255,255,.18);transition:opacity .3s}
+.pins h3{transition:color .3s}.pins article.set h3{color:#efc067}
+.pins ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:5px 20px;margin-top:12px}
+.pins .end{min-height:56vh;min-height:56svh;display:flex;align-items:flex-start;padding-top:26px;border-top:1px solid rgba(255,255,255,.18);color:#c9d5cb}.pins .end h3{color:#efc067;margin-bottom:10px}.pins .end a{display:inline-block;padding:12px 0;color:#fff;text-underline-offset:5px}
+@media(max-width:899px){.pins ul{grid-template-columns:repeat(2,minmax(0,1fr));font-size:16px}}
+@media(min-width:900px){#skills .stage{background:none}.pins article{min-height:36vh;padding:5vh 0}.pins .end{min-height:75vh;padding-top:5vh}}
+</style>
+<div class="field flip" id="skills"><div class="duo">
+  <div class="stage"><canvas id="lock" role="img" aria-label="A clear padlock with brass pins. Scrolling pushes the key in and sets one pin for each skill group, then the lock opens."></canvas></div>
+  <div class="col"><h2>Skills</h2><p class="lead">Six areas, one per pin. The lock opens when all six are set.</p>
+  <div class="pins">
+<article data-pin="0"><h3>Identity and security</h3><ul><li>Dell One Identity Manager</li><li>Identity governance (IGA)</li><li>Role-based access control</li><li>Active Directory</li><li>Azure AD</li><li>Group Access Management</li><li>Fortinet security</li><li>Cyber threat management</li><li>SQL injection defence</li><li>C2PA</li></ul></article>
+<article data-pin="1"><h3>Cloud and networks</h3><ul><li>Microsoft Azure</li><li>AWS SysOps, EBS, DNS, SQL</li><li>AWS Organizations</li><li>SD-WAN</li><li>Amazon Connect</li><li>Network security</li></ul></article>
+<article data-pin="2"><h3>Service management and systems</h3><ul><li>ServiceNow incident and request</li><li>Software asset management</li><li>ITIL 4</li><li>Windows Server</li><li>SCCM</li><li>Microsoft Intune</li><li>Red Hat Enterprise Linux</li><li>Hardware management</li><li>PMO</li></ul></article>
+<article data-pin="3"><h3>Productivity platforms</h3><ul><li>Microsoft 365 administration</li><li>Teams</li><li>SharePoint</li><li>OneDrive</li><li>Power Automate</li><li>Power Platform</li><li>Google Workspace</li></ul></article>
+<article data-pin="4"><h3>Databases and analytics</h3><ul><li>Microsoft SQL Server</li><li>SSIS</li><li>Advanced SQL</li><li>Database management</li><li>Power BI</li><li>Data mining</li><li>Data cleansing</li></ul></article>
+<article data-pin="5"><h3>AI and scripting</h3><ul><li>Generative AI</li><li>Chain-of-thought prompting</li><li>Agentic systems</li><li>Chatbots</li><li>Guardrails AI</li><li>Model Context Protocol</li><li>Python</li><li>JavaScript</li></ul></article>
+<div class="end"><div><h3>All six set, lock open</h3><p>Related certificates are listed further down, with their credential IDs.</p><p><a href="#certificates">Go to certificates</a></p></div></div></div></div>
+</div></div>
+
+<style>
+#education{background:var(--mist);padding-block:clamp(48px,7vw,104px)}
+#education .lead{margin:12px 0 34px;color:var(--soft)}
+.time{position:relative}.time li{padding:14px 0 16px;border-top:1px solid var(--line)}
+.time li>div:first-child{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px}.time b{font-weight:600}.time span{color:var(--soft);grid-column:1}.time em{font-style:normal;color:var(--soft);grid-column:2;grid-row:1;white-space:nowrap}
+.track{position:relative;height:16px;margin-top:10px;background:color-mix(in srgb,var(--ink) 7%,transparent);border-radius:3px}.track i{position:absolute;inset:0 auto 0 0;border-radius:3px;background:light-dark(#1f5a41,#5aa683)}.track i.job{background:var(--zari)}
+.years{position:relative;height:26px;margin-top:4px;font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums}.years span{position:absolute;top:4px}
+.keys{display:flex;gap:22px;margin-bottom:14px}.keys span::before{content:"";display:inline-block;width:22px;height:10px;border-radius:2px;margin-right:8px;background:light-dark(#1f5a41,#5aa683)}.keys span+span::before{background:var(--zari)}
+@media(max-width:560px){.years span:nth-child(even){display:none}}
+@media(min-width:900px){.time li{display:grid;grid-template-columns:minmax(0,38%) minmax(0,1fr);gap:28px;align-items:center}.track{margin:0;height:22px}.years{margin-left:calc(38% + 28px)}}
+</style>
+<section id="education"><div class="in">
+  <h2>Two degrees, alongside the job</h2><p class="lead">Cybersecurity at Amity University and design and computing at BITS Pilani, studied while working at HCLTech.</p>
+  <p class="keys"><span>Study</span><span>Work</span></p>
+  <ul class="time">
+<li><div><b>BITS Pilani</b><span>B.Sc Design and Computing</span><em>Jul 2024 to Jul 2028</em></div><div class="track"><i class="study" style="left:56.41%;width:41.88%"></i></div></li>
+<li><div><b>Amity University</b><span>BCA Cybersecurity</span><em>Jan 2024 to Mar 2027</em></div><div class="track"><i class="study" style="left:51.28%;width:33.33%"></i></div></li>
+<li><div><b>HCLTech</b><span>Scholar, engineer, analyst, consultant</span><em>Aug 2022 to present</em></div><div class="track"><i class="job" data-now style="left:36.75%;width:45.09%"></i></div></li>
+<li><div><b>e-Bridge Institute</b><span>Part-time work</span><em>Nov 2020 to Jul 2022</em></div><div class="track"><i class="job" style="left:18.80%;width:17.95%"></i></div></li>
+<li><div><b>GOVT HSS Kokkallur</b><span>Plus Two Science, 85%</span><em>2020 to 2022</em></div><div class="track"><i class="study" style="left:14.36%;width:20.51%"></i></div></li>
+<li><div><b>GOVT HSS Kokkallur</b><span>SSLC, 100%</span><em>2019 to 2020</em></div><div class="track"><i class="study" style="left:4.10%;width:10.26%"></i></div></li>
+</ul><div class="years" aria-hidden="true"><span style="left:0.00%">2019</span><span style="left:10.26%">2020</span><span style="left:20.51%">2021</span><span style="left:30.77%">2022</span><span style="left:41.03%">2023</span><span style="left:51.28%">2024</span><span style="left:61.54%">2025</span><span style="left:71.79%">2026</span><span style="left:82.05%">2027</span><span style="left:92.31%">2028</span></div>
+</div></section>
+
+<style>
+#certificates{padding-block:clamp(48px,7vw,104px)}
+#certificates .lead{margin:12px 0 30px;color:var(--soft)}
+.groups{columns:1;column-gap:clamp(32px,5vw,72px)}
+details{break-inside:avoid;border-top:3px solid var(--zari);margin-bottom:30px}
+summary{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0 10px;cursor:pointer;list-style:none;min-height:48px}summary::-webkit-details-marker{display:none}summary h3{font-size:23px}summary span{color:var(--soft)}
+summary span::after{content:"";display:inline-block;width:8px;height:8px;margin:0 2px 2px 12px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}details[open] summary span::after{transform:rotate(-135deg);margin-bottom:-2px}
+details li{display:grid;padding:9px 0;border-top:1px solid var(--line);line-height:1.4}details b{font-weight:500}details li span{color:var(--soft);font-size:15.5px;display:flex;flex-wrap:wrap;gap:0 14px}details i{font-style:normal;overflow-wrap:anywhere}
+@media(min-width:900px){.groups{columns:2}}
+</style>
+<section id="certificates"><div class="in">
+  <h2>Certificates</h2><p class="lead">41 certificates and course modules, listed with their credential IDs where one was issued.</p>
+  <div class="groups">
+<details open><summary><h3>Cybersecurity</h3><span>5</span></summary><ul><li><b>Fortinet Certified Associate in Cybersecurity</b><span>Fortinet<i>Valid to Jul 2026</i></span></li><li><b>Cyber Threat Management</b><span>Cisco</span></li><li><b>CompTIA Security+: Physical Security Controls</b><span>Skillsoft<i>ID 94075550</i></span></li><li><b>SQL Injection Attacks</b><span>EC-Council<i>ID 3683264269249</i></span></li><li><b>Cybersecurity Essentials</b><span>Great Learning Academy</span></li></ul></details>
+<details open><summary><h3>Cloud</h3><span>9</span></summary><ul><li><b>Azure Cloud Concepts</b><span>LearnTube.ai<i>ID Azu9212022276269</i></span></li><li><b>Core Azure Services</b><span>LearnTube.ai<i>ID 9222022276269</i></span></li><li><b>AWS SysOps Associate: Database and EBS Volume Management</b><span>Skillsoft<i>ID 105212004</i></span></li><li><b>AWS SysOps Associate: Management Tools</b><span>Skillsoft<i>ID 105214684</i></span></li><li><b>AWS SysOps Associate: Managing AWS Accounts</b><span>Skillsoft<i>ID 105226297</i></span></li><li><b>AWS SysOps Associate: DNS Name Resolution</b><span>Skillsoft<i>ID 105745910</i></span></li><li><b>AWS SysOps Associate: AWS SQL Solutions</b><span>Skillsoft<i>ID 104439047</i></span></li><li><b>AWS Shared Responsibility Model</b><span>AWS Training Online</span></li><li><b>Introduction to AWS Organizations</b><span>AWS Training Online</span></li></ul></details>
+<details open><summary><h3>Service, process and people</h3><span>11</span></summary><ul><li><b>Introduction to ITIL 4</b><span>Skillsoft<i>ID 95252792</i></span></li><li><b>ITIL 4: Key Concepts of Service Management</b><span>Skillsoft<i>ID 100191140</i></span></li><li><b>ITIL 4: The Guiding Principles</b><span>Skillsoft<i>ID 100195330</i></span></li><li><b>Lean Six Sigma AI Yellow Belt</b><span>Sparen &amp; Gewinn Consulting<i>ID SG2024A141860</i></span></li><li><b>Enterprise Design Thinking, Practitioner and Co-Creator</b><span>IBM</span></li><li><b>Agile Foundations: Fundamentals</b><span>Skillsoft</span></li><li><b>Strategic Human Resource Management</b><span>Amity University</span></li><li><b>Skills for Team Leaders</b><span>Skillsoft</span></li><li><b>Customer Engagement and Communication Dynamics</b><span>IBM SkillsBuild</span></li><li><b>Emotional Intelligence</b><span>Learnmall.in</span></li><li><b>Basics of Negotiation Skills</b><span>Learnmall.in</span></li></ul></details>
+<details><summary><h3>Databases</h3><span>5</span></summary><ul><li><b>Professional Certificate in Database Management System</b><span>European Open University</span></li><li><b>Advanced SQL Queries</b><span>Skillsoft<i>ID 105366619</i></span></li><li><b>SQL Tables</b><span>Skillsoft<i>ID 105492413</i></span></li><li><b>SQL Security Architecture</b><span>Skillsoft<i>ID 105487720</i></span></li><li><b>SQL Transactions</b><span>Skillsoft<i>ID 105493145</i></span></li></ul></details>
+<details><summary><h3>Data and marketing</h3><span>6</span></summary><ul><li><b>Google Analytics Certification</b><span>Google</span></li><li><b>Fundamentals of Digital Marketing</b><span>Google<i>ID NPC 4K2 LK9</i></span></li><li><b>Conversion Optimization</b><span>Google</span></li><li><b>Introduction to Data Analytics</b><span>Simplilearn</span></li><li><b>A-Z of Data Science with Industry Examples</b><span>Learnmall.in</span></li><li><b>Introduction to Digital Marketing</b><span>Learnmall.in</span></li></ul></details>
+<details><summary><h3>Programming and Excel</h3><span>5</span></summary><ul><li><b>Programming with Python</b><span>Great Learning Academy</span></li><li><b>Ultimate JavaScript Strings</b><span>EC-Council</span></li><li><b>Excel Advanced Functions and Formulas</b><span>Skillsoft<i>ID 105493876</i></span></li><li><b>Advanced Excel</b><span>Amity University</span></li><li><b>Microsoft Excel Masterclass</b><span>Learnmall.in</span></li></ul></details>
+</div>
+</div></section>
+
+<style>
+#contact{background:var(--green);color:#f3f5f0;padding-block:clamp(56px,9vw,130px) 28px}
+#contact h2{font-size:clamp(34px,5vw,58px);max-width:16ch}
+#contact .ways{margin-top:34px;display:grid;gap:0}
+.way{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:center;padding:18px 0;border-top:1px solid rgba(255,255,255,.22)}
+.way span{color:#c9d5cb;grid-column:1}.way a,.way strong{font-size:clamp(20px,2.8vw,32px);font-weight:500;line-height:1.3;grid-column:1;text-decoration-thickness:1px;text-underline-offset:6px;overflow-wrap:anywhere}
+.way button{grid-column:2;grid-row:1/3;background:none;border-color:rgba(255,255,255,.55);color:#fff;min-width:92px;justify-content:center}.way button:hover{background:rgba(255,255,255,.12)}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:clamp(40px,6vw,80px);color:#c9d5cb}footer a{padding-block:10px;display:inline-block}
+</style>
+<section id="contact"><div class="in">
+  <h2>Discuss a role or a project</h2>
+  <div class="ways">
+    <div class="way"><span>Email</span><a href="mailto:neerej.suresan.s@gmail.com">neerej.suresan.s@gmail.com</a><button class="btn" id="copy-email" data-copy="neerej.suresan.s@gmail.com">Copy</button></div>
+    <div class="way"><span>Phone</span><a href="tel:+918590271943">+91 85902 71943</a><button class="btn" id="copy-phone" data-copy="+918590271943">Copy</button></div>
+    <div class="way"><span>Location</span><strong>Kozhikode, Kerala, India</strong></div>
+  </div>
+  <footer><span>Neerej S Suresan</span><a href="#top">Back to top</a></footer>
+</div></section>
+
+<script src="js/three.min.js"></script>
+<script src="js/glyphs.js"></script>
+<script src="js/stage.js"></script>
+<script src="js/hero.js"></script>
+<script src="js/pass.js"></script>
+<script src="js/lock.js"></script>
+<script>
+{
+  const $ = q => document.querySelector(q), all = q => [...document.querySelectorAll(q)], bar = $('#bar');
+  const plainPhoto = () => { $('#portrait').parentNode.innerHTML = '<img class="photo" src="assets/photo.webp" alt="Neerej S Suresan">'; bar.parentNode.remove(); };
+  const hide = id => { const c = document.getElementById(id); c.closest('.stage').style.display = 'none'; };
+
+  if (!self.THREE) { plainPhoto(); hide('pass'); hide('lock'); }
+  else {
+    Stage.progress.on = v => { bar.style.width = v * 100 + '%'; };
+    heroScene($('#portrait')).then(() => bar.parentNode.remove(), err => { console.error(err); plainPhoto(); });
+    // The other two scenes start loading shortly before they are needed.
+    const soon = (id, make) => { const io = new IntersectionObserver(([e]) => { if (!e.isIntersecting) return; io.disconnect(); make(document.getElementById(id)).then(s => { scenes[id] = s; read(true); }, err => { console.error(err); hide(id); }); }, { rootMargin: '900px' }); io.observe(document.getElementById(id)); };
+    const scenes = {}, roles = all('[data-role]'), pins = all('[data-pin]'), end = $('.pins .end');
+    const facts = roles.map(r => ({ title: r.querySelector('h3').textContent, when: r.querySelector('.when').textContent }));
+    let queued = false;
+    function read(first) {
+      queued = false; const line = innerHeight * (innerWidth < 900 ? .74 : .5);
+      if (scenes.pass) { let k = 0; roles.forEach((r, i) => { if (r.getBoundingClientRect().top < line) k = i; }); scenes.pass.role(k); }
+      let v = 0; pins.forEach(p => { const r = p.getBoundingClientRect(), f = Math.min(1, Math.max(0, (line - r.top) / r.height)); v += f; p.classList.toggle('set', f > .15); });
+      const r = end.getBoundingClientRect(); const span = line - (innerHeight - r.height - parseFloat(getComputedStyle(end.closest('.col')).paddingBottom)); v += Math.min(1, Math.max(0, (line - r.top) / (span * .85)));
+      if (scenes.lock) first === true ? scenes.lock.at(v) : scenes.lock.go(v);
+    }
+    addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(() => read()); } }, { passive: true });
+    addEventListener('resize', () => read());
+    soon('pass', c => passScene(c, facts)); soon('lock', lockScene); read();
+  }
+
+  // Current job runs to today; bars were drawn on a 2019 to 2028.75 scale.
+  const d = new Date(), now = d.getFullYear() + d.getMonth() / 12 + d.getDate() / 372;
+  all('[data-now]').forEach(b => { const left = parseFloat(b.style.left); b.style.width = Math.min(100 - left, (now - 2019) / 9.75 * 100 - left) + '%'; });
+
+  if (innerWidth < 700) all('#certificates details').slice(1).forEach(x => { x.open = false; });
+
+  all('[data-copy]').forEach(b => b.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = 'Copied'; }
+    catch { const s = getSelection(), r = document.createRange(); r.selectNodeContents(b.previousElementSibling); s.removeAllRanges(); s.addRange(r); b.textContent = 'Selected'; }
+    setTimeout(() => { b.textContent = 'Copy'; }, 1800);
+  }));
+}
+</script>
+</body>
+</html>
