@@ -4,6 +4,16 @@
 
 I'm building SCRIBBLE-IT, an open-source IT service management platform, and running Njure Tech, a remote-first operations company that plans its services around each client's budget. My background is in identity and access management, cybersecurity and IT service management.
 
+## Portfolio and experience
+
+**[View my 3D portfolio](https://claude.ai/artifact/B6BUm4a7avKLTJiQsonKUW)**
+
+- **Founder & CEO, [Njure Tech](https://tech.njuregroup.in)**
+- **Identity and Access Management Consultant, HCLTech** (Feb 2025 to present)
+- **Information Systems Analyst, HCLTech** (Aug 2023 to Feb 2025)
+- **IT Support Engineer, Intern, HCLTech** (Dec 2022 to Aug 2023)
+- **TechBee Scholar, HCL** (Aug 2022 to Dec 2022)
+
 ## Projects
 
 ### [SCRIBBLE-IT](https://github.com/neerejsuresan-njuretech/Scribble-IT-Test)
