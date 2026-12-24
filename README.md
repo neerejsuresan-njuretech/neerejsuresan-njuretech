@@ -36,6 +36,10 @@ The corporate website for Njure Group.
 
 [Website](https://njuregroup.in) · [Source code](https://github.com/neerejsuresan-njuretech/Njure-Group)
 
+### DoZo (in development)
+
+A platform for daily and monthly rentals and gig work in Kerala, from Njure Group.
+
 ## Technology behind SCRIBBLE-IT
 
 | Area | Tools |
