@@ -46,7 +46,7 @@ header nav{display:flex;flex:1;justify-content:space-between;font-weight:500}
 <section class="hero" id="top">
   <div class="view"><canvas id="portrait" role="img" aria-label="Three-dimensional portrait of Neerej S Suresan in a gold shirt, with his first name in gold letters behind him and green hills beyond"></canvas></div>
   <div class="load" aria-hidden="true"><i id="bar"></i></div>
-  <header><div class="in"><nav aria-label="Sections"><a href="#work">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a class="x" href="#certificates">Certificates</a><a href="#contact">Contact</a></nav></div></header>
+  <header><div class="in"><nav aria-label="Sections"><a href="#work">Experience</a><a href="#company">Ventures</a><a href="#skills">Skills</a><a class="x" href="#education">Education</a><a class="x" href="#certificates">Certificates</a><a href="#contact">Contact</a></nav></div></header>
   <div class="say"><div class="in">
     <h1>Neerej S Suresan</h1>
     <p>Identity and access management consultant at HCLTech, currently working for Allianz. Based in Kozhikode, Kerala.</p>
@@ -113,19 +113,22 @@ header nav{display:flex;flex:1;justify-content:space-between;font-weight:500}
 </ul></div></section>
 
 <style>
-.company{padding-block:clamp(48px,7vw,104px)}.company .lead{margin:12px 0 30px;color:var(--soft)}
-.company ul{display:grid;gap:30px clamp(28px,4vw,56px)}.company li{border-top:3px solid var(--zari);padding-top:16px}.company li p{margin-top:8px}.company li a{display:inline-block;padding:12px 0;font-weight:500;text-underline-offset:5px}
-@media(min-width:900px){.company ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.company{padding-block:clamp(48px,7vw,104px)}.company .lead{margin:12px 0 34px;color:var(--soft)}
+.company .all{display:grid;gap:36px clamp(28px,4vw,56px)}.company article{border-top:3px solid var(--zari);padding-top:18px;display:grid;gap:22px clamp(28px,4vw,56px);align-content:start}
+.company article div>p:not(.org){margin-top:8px}.company a{display:inline-block;padding:10px 0;font-weight:500;text-underline-offset:5px;overflow-wrap:anywhere}.company .lead a{display:inline;padding:0}.company span{color:var(--soft)}
+.company li{border-top:1px solid var(--line);padding:16px 0 8px}.company li p{margin-top:4px}
+@media(min-width:900px){.company .all{grid-template-columns:repeat(3,minmax(0,1fr))}.company article:not(.solo){grid-column:1/-1;grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.company li:first-child{border:0;padding-top:4px}}
 </style>
 <section class="company" id="company"><div class="in">
   <h2>Founder and CEO, Njure Tech</h2>
-  <p class="lead">Njure Tech is a remote-first operations company that plans its services around each client's budget.</p>
-  <ul>
-    <li><h3>SCRIBBLE-IT</h3><p>An open-source, self-hostable IT service management platform. It brings incidents, service requests, change approvals, assets and access management into one place, with human-supervised AI assistance.</p><a href="https://scribbleit.njuregroup.in">scribbleit.njuregroup.in</a></li>
-    <li><h3>Njure Tech</h3><p>Remote customer support, back-office, e-commerce and telecalling operations.</p><a href="https://tech.njuregroup.in">tech.njuregroup.in</a></li>
-    <li><h3>Njure Group</h3><p>The group's corporate website.</p><a href="https://njuregroup.in">njuregroup.in</a></li>
-    <li><h3>DoZo</h3><p>A platform for daily and monthly rentals and gig work in Kerala, from Njure Group.</p><a href="https://dozo.njuregroup.in">dozo.njuregroup.in</a> <span>(trial version)</span></li>
-  </ul>
+  <p class="lead">Njure Tech is part of <a href="https://njuregroup.in">Njure Group</a>, which brings together technology, handloom, rentals, clean mobility and games from Vattoli Bazar, Kozhikode.</p>
+  <div class="all">
+<article><div><h3>Njure Tech</h3><p class="org">Enterprise technology and remote operations</p><p>A remote-first company offering customer support, back-office, e-commerce and telecalling operations, planned around each client's budget.</p><p><a href="https://tech.njuregroup.in">tech.njuregroup.in</a></p></div><ul><li><h4>SCRIBBLE-IT</h4><p>Free, open-source IT service management for incidents, service requests, change approvals, assets and access. Runs in the browser and on Windows, macOS and Linux.</p><a href="https://scribbleit.njuregroup.in">scribbleit.njuregroup.in</a></li><li><h4>Kadalas</h4><p>30 free PDF and photo tools that work inside your browser, so nothing is uploaded. The name is Malayalam for paper.</p><a href="https://kadalas.njuregroup.in">kadalas.njuregroup.in</a></li></ul></article>
+<article><div><h3>Njure Entertainments</h3><p class="org">Games and entertainment</p><p>The home of every game in the group. All of them are free and open in your browser.</p></div><ul><li><h4>True City: The Mirror World</h4><p>Walk and drive through 49 Kerala towns, talk to people in Malayalam, open a shop and play with friends.</p><a href="https://play.njuregroup.in">play.njuregroup.in</a> <span>(early version, 18+)</span></li><li><h4>Funzone</h4><p>45 games, from Kalari Fight and Boat Race to Sudoku and Pallanguzhi. Play alone, share a phone or race friends online.</p><a href="https://funzone.njuregroup.in">funzone.njuregroup.in</a></li><li><h4>Ludo with friends</h4><p>Ludo for two to four players. Open a table and send the link, or play against the computer.</p><a href="https://ludo.njuregroup.in">ludo.njuregroup.in</a></li></ul></article>
+<article class=solo><div><h3>DoZo</h3><p class="org">Rentals and local helpers</p><p>Rent furniture, appliances, tools and event gear in Kerala, and book local helpers for delivery, loading and repairs.</p><p><a href="https://dozo.njuregroup.in">dozo.njuregroup.in</a> <span>(open trial)</span></p></div></article>
+<article class=solo><div><h3>Vastrathalam</h3><p class="org">Apparel and handloom</p><p>Kerala handlooms, Kasavu sarees and ethnic wear, connecting traditional weavers with online buyers.</p><p><a href="https://vastrathalam.njuregroup.in">vastrathalam.njuregroup.in</a></p></div></article>
+<article class=solo><div><h3>B+ Energies</h3><p class="org">Clean mobility</p><p>Research into hybrid two-wheelers and regenerative battery systems for everyday Indian roads.</p><p><span>Research phase</span></p></div></article>
+</div>
 </div></section>
 
 <style>

@@ -36,11 +36,30 @@ The corporate website for Njure Group.
 
 [Website](https://njuregroup.in) · [Source code](https://github.com/neerejsuresan-njuretech/Njure-Group)
 
-### [DoZo](https://dozo.njuregroup.in) (trial version)
+### [Kadalas](https://github.com/neerejsuresan-njuretech/Kadalas)
 
-A platform for daily and monthly rentals and gig work in Kerala, from Njure Group.
+30 free PDF and photo tools that work inside your browser, so nothing is uploaded.
+
+[Website](https://kadalas.njuregroup.in) · [Source code](https://github.com/neerejsuresan-njuretech/Kadalas)
+
+### [DoZo](https://dozo.njuregroup.in) (open trial)
+
+Rentals and local helpers in Kerala: furniture, appliances, tools and event gear, plus delivery, loading and repairs.
 
 [Website](https://dozo.njuregroup.in)
+
+### Njure Entertainments
+
+Free browser games from Njure Group.
+
+- **[True City: The Mirror World](https://play.njuregroup.in):** walk and drive through 49 Kerala towns (early version, 18+)
+- **[Funzone](https://funzone.njuregroup.in):** 45 games to play alone or with friends ([source code](https://github.com/neerejsuresan-njuretech/funzone))
+- **[Ludo with friends](https://ludo.njuregroup.in):** online Ludo for two to four players
+
+### Other Njure Group ventures
+
+- **[Vastrathalam](https://vastrathalam.njuregroup.in):** Kerala handlooms, Kasavu sarees and ethnic wear
+- **B+ Energies:** research into hybrid two-wheelers and battery systems (research phase)
 
 ## Technology behind SCRIBBLE-IT
 
