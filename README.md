@@ -6,7 +6,7 @@ I'm building SCRIBBLE-IT, an open-source IT service management platform, and run
 
 ## Portfolio and experience
 
-**[View my 3D portfolio](https://neerejsuresan-njuretech.github.io/neerejsuresan-njuretech/)**
+**[View my 3D portfolio](https://neerej.njuregroup.in/)**
 
 - **Founder & CEO, [Njure Tech](https://tech.njuregroup.in)**
 - **Identity and Access Management Consultant, HCLTech** (Feb 2025 to present)
