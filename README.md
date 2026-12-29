@@ -38,9 +38,15 @@ The corporate website for Njure Group.
 
 ### [Kadalas](https://github.com/neerejsuresan-njuretech/Kadalas)
 
-30 free PDF and photo tools that work inside your browser, so nothing is uploaded.
+31 free PDF and photo tools that work inside your browser, so nothing is uploaded.
 
 [Website](https://kadalas.njuregroup.in) · [Source code](https://github.com/neerejsuresan-njuretech/Kadalas)
+
+### [Kurukku](https://github.com/neerejsuresan-njuretech/Kurukku)
+
+Free short links with your own name, a QR code and click counts. No account needed.
+
+[Website](https://kurukku.njuregroup.in) · [Source code](https://github.com/neerejsuresan-njuretech/Kurukku)
 
 ### [DoZo](https://dozo.njuregroup.in) (open trial)
 
